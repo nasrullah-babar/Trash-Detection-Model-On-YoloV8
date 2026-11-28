@@ -68,13 +68,13 @@ Rather than relying on heavy cloud servers, the whole setup is designed to run o
   <img src="runs/detect/train/train_batch0.jpg" alt="YOLOv8 Training and Validation Metrics" width="85%" />
 </p>
 
-*Figure 2: Training and validation loss curves alongside precision, recall, and mAP over the course of training.*
+*Figure 2: Sample training batch showing augmented real-world waste images and their ground-truth bounding boxes.*
 
 <p align="center">
   <img src="runs/detect/train/labels.jpg" alt="Sample Waste Detection Output" width="85%" />
 </p>
 
-*Figure 3: Sample predictions from the validation set showing bounding boxes and confidence scores on real-world trash.*
+*Figure 3: TACO dataset label distribution across classes alongside bounding-box position and size heatmaps.*
 
 ---
 
